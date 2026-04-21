@@ -1,0 +1,6 @@
+{
+  "name": "Nexus Cache Proxy",
+  "description": "High-performance API response proxy with automated TTL invalidation and real-time monitoring dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
